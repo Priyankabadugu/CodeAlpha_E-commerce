@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Store - E-Commerce",
+  "description": "An attractive full-stack e-commerce store with Express REST API, product catalog, cart, multi-step checkout, user registration/login, order history, and AI product assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
